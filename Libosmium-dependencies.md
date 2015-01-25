@@ -114,11 +114,18 @@ The Libosmium API documentation can be built using [Doxygen](http://www.stack.nl
 
 You can install all important dependencies with:
 
-    sudo apt-get install cmake cmake-curses-gui make libprotobuf-dev protobuf-compiler libosmpbf-dev libexpat1-dev zlib1g-dev libbz2-dev
+    sudo apt-get install \
+        cmake cmake-curses-gui make \
+        libprotobuf-dev protobuf-compiler libosmpbf-dev \
+        libexpat1-dev \
+        zlib1g-dev libbz2-dev
 
 and all extra dependencies with:
 
-    sudo apt-get install libsparsehash-dev libboost-dev libboost-program-options-dev libgdal1-dev libgeos++-dev libproj-dev doxygen graphviz
+    sudo apt-get install libsparsehash-dev \
+        libboost-dev libboost-program-options-dev \
+        libgdal1-dev libgeos++-dev libproj-dev \
+        doxygen graphviz
 
 
 ## Installing dependencies on Mac OS/X
