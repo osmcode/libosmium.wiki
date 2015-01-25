@@ -1,5 +1,5 @@
 
-# Building libosmium
+# Building Libosmium
 
 Libosmium is a header-only library, that means that you do not have to build anything. But you might want to build the tests, examples, benchmarks or the documentation. This page explains how to do that.
 
@@ -17,10 +17,10 @@ CMake knows several different _build types_ that result in the use of different 
 
     cmake -DCMAKE_BUILD_TYPE=Dev
 
-Here are the build types used for libosmium:
+Here are the build types used for Libosmium:
 
 * `Debug`: Debug mode, no optimizations.
-* `Dev`: For libosmium developers. All build options are set to ON and very strict compiler warnings are enabled.
+* `Dev`: For Libosmium developers. All build options are set to ON and very strict compiler warnings are enabled.
 * `MinSizeRel`: Release mode, optimize for small binary.
 * `RelWithDebInfo`: Release mode with debug information compiled in. Use this unless the binaries generated are too big for you.
 * `Release`: Release mode.
@@ -35,15 +35,15 @@ Depending on the build type (see above), different build options are `ON` or `OF
 etc.
 
 * `BUILD_BENCHMARKS` Build the benchmark programs. `OFF` by default unless in `Dev` build. You only need this if you intend to run the benchmarks.
-* `BUILD_DATA_TESTS` Build the _data tests_. This if `OFF` by default unless in `Dev` build. These tests need OSM test data from a different repository, so they are a bit more difficult to run. See [[Testing libosmium]] for details.
+* `BUILD_DATA_TESTS` Build the _data tests_. This if `OFF` by default unless in `Dev` build. These tests need OSM test data from a different repository, so they are a bit more difficult to run. See [[Testing Libosmium]] for details.
 * `BUILD_EXAMPLES` Build the examples. `ON` by default. The examples will be in the `examples` directory.
-* `BUILD_HEADERS` This is `OFF` by default unless in `Dev` build, because it is only interesting for libosmium developers. This will build every libosmium header file by itself to check if the include dependencies are all set correctly.
-* `BUILD_TESTING` Build the unit tests. `ON` by default. See [[Testing libosmium]] for details.
+* `BUILD_HEADERS` This is `OFF` by default unless in `Dev` build, because it is only interesting for Libosmium developers. This will build every Libosmium header file by itself to check if the include dependencies are all set correctly.
+* `BUILD_TESTING` Build the unit tests. `ON` by default. See [[Testing Libosmium]] for details.
 
 
 ## Building on Linux and Mac OS/X
 
-First clone libosmium from the git repository (or install it in some other way):
+First clone Libosmium from the git repository (or install it in some other way):
 
     git clone https://github.com/osmcode/libosmium
     cd libosmium

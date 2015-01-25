@@ -1,0 +1,131 @@
+
+# Libosmium dependencies
+
+Different parts of Libosmium have different dependencies. You do not need to install all of them, just those that you need for whatever you are doing with Libosmium. But for a beginner it is not always easy to see which dependencies are needed and which aren't. This documentation differentiates between _important_ dependencies and _extra_ dependencies to help you out. You should at least install the important dependencies when starting to experiment with Libosmium, but feel free to install all dependencies. Whatever is not needed will not be used anway, it will not slow down your program or make the binaries bigger.
+
+In addition to the programs listed here, you'll need a C++ compiler which supports C++11. Clang 3.4 or later and GCC 4.8 or later are known to work. For Windows compiler see the [[building instructions|Building Libosmium]].
+
+
+## _Important_ dependencies
+
+### CMake and Make
+
+To build the tests, examples, etc. you need the [CMake](http://www.cmake.org/) build system. Programs using Libosmium can, of course, be built with any build system you like, but the Libosmium repository as well as many projects based on Libosmium use it.
+
+CMake has an optional curses-based configuration tool called `ccmake`. It is recommended that you install this also.
+
+CMake usually generates a Makefile for Make, which you will also need.
+
+* Debian/Ubuntu: `cmake`, `cmake-curses-gui`, `make`
+
+### Google Protocol Buffers
+
+[Google Protocol Buffers](http://code.google.com/p/protobuf/) in at least version 2.3.0 is needed for reading and writing [OSM PBF files](http://wiki.openstreetmap.org/wiki/PBF_Format).
+
+* Debian/Ubuntu: `libprotobuf-dev`, `protobuf-compiler`
+* openSUSE: `protobuf-devel`
+* Homebrew: `protobuf`
+
+### OSMPBF
+
+The [OSMPBF library](https://github.com/scrosby/OSM-binary) is needed for reading and writing [OSM PBF files](http://wiki.openstreetmap.org/wiki/PBF_Format).
+
+* Debian/Ubuntu: `libosmpbf-dev` (The package in Ubuntu 14.04 and older is too old, install from source instead.)
+* Homebrew: `osm-pbf`
+
+### Expat
+
+[Expat](http://expat.sourceforge.net/) is needed for parsing OSM XML files.
+
+* Debian/Ubuntu: `libexpat1-dev`
+* openSUSE: `libexpat-devel`
+* Homebrew: `expat`
+
+### ZLib
+
+[zlib](http://www.zlib.net/) is needed for reading and writing OSM PBF files and for GZip support when reading and writing XML files.
+
+* Debian/Ubuntu: `zlib1g-dev`
+* openSUSE: `zlib-devel`
+
+### bz2lib
+
+[bz2lib](http://www.bzip.org/) is needed for BZip2 support when reading and writing OSM XML files.
+
+* Debian/Ubuntu: `libbz2-dev`
+
+
+## _Extra_ dependencies
+
+### Google Sparsehash
+
+Google Sparsehash (http://code.google.com/p/google-sparsehash/) is needed for the `sparse-mem-table` index map, often used as a node location store.
+
+* Debian/Ubuntu: `libsparsehash-dev`
+* openSUSE: `sparsehash`
+* Homebrew: `google-sparsehash`
+
+### Boost Iterator and Boost Regex
+
+[Boost](http://www.boost.org/) Iterator is used Tag filters and for the Object Pointer Collection. Boost Regex is used for OPL output. If your Boost version is older than 1.48, Libosmium will use its own copy of the parts of the Regex library it needs.
+
+* Debian/Ubuntu: `libboost-dev`
+* openSUSE: `boost-devel`
+* Homebrew: `boost`
+
+### Boost Program Options
+
+[Boost Program Options](http://www.boost.org/doc/libs/1_54_0/doc/html/program_options.html) is needed for parsing command line options in some examples.
+
+* Debian/Ubuntu: `libboost-program-options-dev`
+
+### GDAL
+
+[GDAL/OGR](http://gdal.org/) is needed if you want to convert OSM geometries into OGR geometries.
+
+* Debian/Ubuntu: `libgdal1-dev`
+* openSUSE: `libgdal-devel`
+* Homebrew: `gdal`
+
+### GEOS
+
+[GEOS](http://trac.osgeo.org/geos/) is needed if you want to convert OSM geometries into GEOS geometries.
+
+* Debian/Ubuntu: `libgeos++-dev`
+* openSUSE: `libgeos-devel`
+* Homebrew: `geos`
+
+### Proj.4
+
+The [Proj.4](http://trac.osgeo.org/proj/) library is needed if you want to project OSM coordinates into spatial reference systems other than Web Mercator (EPSG 3857, often named Google Mercator).
+
+* Debian/Ubuntu: `libproj-dev`
+
+### Doxygen
+
+The Libosmium API documentation can be built using [Doxygen](http://www.stack.nl/~dimitri/doxygen/). Usually you do not need to do this, because the API reference is available [online](http://osmcode.org/libosmium/reference). If you want to build it yourself, you need [Graphviz](http://www.graphviz.org/) in addition to Doxygen.
+
+* Debian/Ubuntu: `doxygen`, `graphviz`
+
+
+## Installing dependencies on Linux
+
+### Debian/Ubuntu
+
+You can install all important dependencies with:
+
+    sudo apt-get install cmake cmake-curses-gui make libprotobuf-dev protobuf-compiler libosmpbf-dev libexpat1-dev zlib1g-dev libbz2-dev
+
+and all extra dependencies with:
+
+    sudo apt-get install libsparsehash-dev libboost-dev libboost-program-options-dev libgdal1-dev libgeos++-dev libproj-dev doxygen graphviz
+
+
+## Installing dependencies on Mac OS/X
+
+(...)
+
+## Installing dependencies on Windows
+
+(...)
+

@@ -1,4 +1,4 @@
-# Testing libosmium
+# Testing Libosmium
 
 Libosmium uses the [Catch](https://github.com/philsquared/Catch/) unit testing framework and CTest which is part of the [CMake](http://www.cmake.org/) suite.
 
@@ -9,7 +9,7 @@ Tests should never fail. If they do fail in your environment, please report this
 
 ## Running the tests
 
-To run the tests, build the project es described in [[Building libosmium]] and then run
+To run the tests, build the project es described in [[Building Libosmium]] and then run
 
     ctest
 
@@ -54,7 +54,7 @@ You can also run the unit tests manually without going through CTest. After buil
 
 ## Data tests
 
-Data tests need external OSM test data to run. They are enabled or disabled with `BUILD_DATA_TESTS`, but you have to install the test data for them to work. In the same directory you installed `libosmium` in, clone the osm-testdata repository:
+Data tests need external OSM test data to run. They are enabled or disabled with `BUILD_DATA_TESTS`, but you have to install the test data for them to work. In the same directory you installed Libosmium in, clone the osm-testdata repository:
 
     git clone https://github.com/osmcode/osm-testdata
 
