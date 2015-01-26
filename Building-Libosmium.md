@@ -69,10 +69,23 @@ Now you can call
 
 to complete the build.
 
+For Mac users: If you have clang 3.2 or newer, use the system compiler. If not you have to build the compiler yourself. See the instructions on http://clang.llvm.org/ .
+
 
 ## Building on Windows
 
 (...)
+
+
+## Building the reference documentation
+
+To build the documentation you'll need [[Doxygen|Libosmium dependencies#doxygen]].
+
+After configuring with CMake as described above, call
+
+    make doc
+
+to create the reference documentation.
 
 
 ## If something didn't work

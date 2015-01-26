@@ -66,12 +66,12 @@ The Proj.4 library is only needed when you want to project OSM locations into ar
 
 ## CMake configuration
 
-If you are using CMake to configure your project, copy the file [FindOsmium.cmake](https://github.com/osmcode/libosmium/tree/master/cmake/FindOsmium.cmake) to your project:
+If you are using CMake to configure your project, copy the file [FindOsmium.cmake](https://github.com/osmcode/libosmium/blob/master/cmake/FindOsmium.cmake) to your project:
 
     cd your-project
     mkdir -p cmake
     cd cmake
-    wget XXX
+    wget https://github.com/osmcode/libosmium/raw/master/cmake/FindOsmium.cmake
 
 and include it in your `CMakeLists.txt`:
 
