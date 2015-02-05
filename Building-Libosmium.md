@@ -74,7 +74,11 @@ For Mac users: If you have clang 3.2 or newer, use the system compiler. If not y
 
 ## Building on Windows
 
-(...)
+_Note that the Windows support is currently unfinished. Some things still do not work, but we are working on it._
+
+You need a rather new Visual C++ compiler for this to work. Visual C++ 2013 (a.k.a 12.0) is __not__ supported. You'll need 2014 CTP or the 2015 Preview. This is due to the limited C++11 support in earlier versions of Visual C++.
+
+This section will be expanded in the future. For the time being look at the [Appveyor build script](https://github.com/osmcode/libosmium/blob/master/appveyor.yml) to get an idea what to do.
 
 
 ## Building the reference documentation
