@@ -79,9 +79,18 @@ _Note that the Windows support is currently unfinished. Some things still do not
 You need a rather new Visual C++ compiler for this to work. Visual C++ 2013 (a.k.a 12.0) is __not__ supported. You'll need 2014 CTP or the 2015 Preview. This is due to the limited C++11 support in earlier 
 versions of Visual C++.
 
-If you are building with `BUILD_HEADERS` you'll get linker warnings LNK4221. You can ignore them safely.
+The easiest way on Windows is to use `windows-builds` repository (https://github.com/mapbox/windows-builds).
 
-This section will be expanded in the future. For the time being look at the [Appveyor build script](https://github.com/osmcode/libosmium/blob/master/appveyor.yml) to get an idea what to do.
+When the pre-requisites (Visual Studio 2014/2015, git) are in place, it should not take more than these steps to compile libosmium:
+ 
+```
+git clone https://github.com/mapbox/windows-builds.git
+cd windows-builds
+settings.bat
+scripts\build_libosmium_deps
+scripts\package_libosmium_deps
+scripts\build_libosmium vs
+```
 
 
 ## Building the reference documentation
