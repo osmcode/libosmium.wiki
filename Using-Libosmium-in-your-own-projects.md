@@ -112,4 +112,4 @@ See the [Libosmium manual](http://osmcode.org/libosmium/manual/libosmium-manual.
 
 ## Sample Compilation String
 
-g++ osm_processor.cpp --std=c++11 -lprotobuf-lite -lpthread -lz -lexpat -losmpbf -lbz2
+`g++ osm_processor.cpp --std=c++11 -lprotobuf-lite -lpthread -lz -lexpat -losmpbf -lbz2`
