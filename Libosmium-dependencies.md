@@ -20,7 +20,7 @@ CMake usually generates a Makefile for Make, which you will also need.
 
 ### Google Protocol Buffers
 
-[Google Protocol Buffers](http://code.google.com/p/protobuf/) in at least version 2.3.0 is needed for reading and writing [OSM PBF files](http://wiki.openstreetmap.org/wiki/PBF_Format).
+[Google Protocol Buffers](http://code.google.com/p/protobuf/) in at least version 2.4.0 is needed for reading and writing [OSM PBF files](http://wiki.openstreetmap.org/wiki/PBF_Format).
 
 * Debian/Ubuntu: `libprotobuf-dev`, `protobuf-compiler`
 * openSUSE: `protobuf-devel`
