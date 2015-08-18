@@ -34,6 +34,15 @@ For XML input you need the Expat XML parser, for XML output no special XML libra
 
 For PBF input and output you need several libraries and threading enabled.
 
+For version 2.3.0 and above you don't need much:
+
+* Dependencies: [[Zlib|Libosmium-dependencies#zlib]]
+* Link with: `libz`, `ws2_32` (Windows only), enable multithreading
+* Classes: `osmium::io::Reader`, `osmium::io::Writer`
+* Include files: `osmium/io/any_input.hpp`, `osmium/io/any_output.hpp`, `osmium/io/pbf_input.hpp`, `osmium/io/pbf_output.hpp`
+
+For versions up to 2.2 you need some more libraties:
+
 * Dependencies: [[Google Protocol Buffers|Libosmium-dependencies#google-protocol-buffers]], [[OSMPBF|Libosmium-dependencies#osmpbf]], [[Zlib|Libosmium-dependencies#zlib]]
 * Link with: `libprotobuf-lite`, `libosmpbf`, `libz`, `ws2_32` (Windows only), enable multithreading
 * Classes: `osmium::io::Reader`, `osmium::io::Writer`

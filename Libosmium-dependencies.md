@@ -3,6 +3,8 @@
 
 Different parts of Libosmium have different dependencies. You do not need to install all of them, just those that you need for whatever you are doing with Libosmium. But for a beginner it is not always easy to see which dependencies are needed and which aren't. This documentation differentiates between _important_ dependencies and _extra_ dependencies to help you out. You should at least install the important dependencies when starting to experiment with Libosmium, but feel free to install all dependencies. Whatever is not needed will not be used anway, it will not slow down your program or make the binaries bigger.
 
+Two external header-only libraries have been included in the libosmium repository, so you do not need to install them: [protozero](https://github.com/mapbox/protozero) and [utf8-cpp](http://utfcpp.sourceforge.net/).
+
 In addition to the programs listed here, you'll need a C++ compiler which supports C++11. Clang 3.4 or later and GCC 4.8 or later are known to work. For Windows compiler see the [[building instructions|Building Libosmium]].
 
 
@@ -18,7 +20,9 @@ CMake usually generates a Makefile for Make, which you will also need.
 
 * Debian/Ubuntu: `cmake`, `cmake-curses-gui`, `make`
 
-### Google Protocol Buffers
+### Google Protocol Buffers (until version 2.2)
+
+_Not needed any more from version 2.3.0 onwards_
 
 [Google Protocol Buffers](http://code.google.com/p/protobuf/) in at least version 2.4.0 is needed for reading and writing [OSM PBF files](http://wiki.openstreetmap.org/wiki/PBF_Format).
 
@@ -26,7 +30,9 @@ CMake usually generates a Makefile for Make, which you will also need.
 * openSUSE: `protobuf-devel`
 * Homebrew: `protobuf`
 
-### OSMPBF
+### OSMPBF (until version 2.2)
+
+_Not needed any more from version 2.3.0 onwards_
 
 The [OSMPBF library](https://github.com/scrosby/OSM-binary) is needed for reading and writing [OSM PBF files](http://wiki.openstreetmap.org/wiki/PBF_Format).
 
@@ -116,7 +122,6 @@ You can install all important dependencies with:
 
     sudo apt-get install \
         cmake cmake-curses-gui make \
-        libprotobuf-dev protobuf-compiler libosmpbf-dev \
         libexpat1-dev \
         zlib1g-dev libbz2-dev
 
