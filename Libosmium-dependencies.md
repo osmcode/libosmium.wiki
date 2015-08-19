@@ -89,7 +89,7 @@ Google Sparsehash (http://code.google.com/p/google-sparsehash/) is needed for th
 
 [GDAL/OGR](http://gdal.org/) is needed if you want to convert OSM geometries into OGR geometries.
 
-* Debian/Ubuntu: `libgdal1-dev`
+* Debian/Ubuntu: `libgdal-dev`
 * openSUSE: `libgdal-devel`
 * Homebrew: `gdal`
 
@@ -129,7 +129,7 @@ and all extra dependencies with:
 
     sudo apt-get install libsparsehash-dev \
         libboost-dev libboost-program-options-dev \
-        libgdal1-dev libgeos++-dev libproj-dev \
+        libgdal-dev libgeos++-dev libproj-dev \
         doxygen graphviz
 
 
