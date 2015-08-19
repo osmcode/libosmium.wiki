@@ -60,6 +60,13 @@ The [OSMPBF library](https://github.com/scrosby/OSM-binary) is needed for readin
 
 * Debian/Ubuntu: `libbz2-dev`
 
+### Boost Iterator
+
+[Boost](http://www.boost.org/) Iterator is used Tag filters and for the Object Pointer Collection.
+
+* Debian/Ubuntu: `libboost-dev`
+* openSUSE: `boost-devel`
+* Homebrew: `boost`
 
 ## _Extra_ dependencies
 
@@ -70,14 +77,6 @@ Google Sparsehash (http://code.google.com/p/google-sparsehash/) is needed for th
 * Debian/Ubuntu: `libsparsehash-dev`
 * openSUSE: `sparsehash`
 * Homebrew: `google-sparsehash`
-
-### Boost Iterator
-
-[Boost](http://www.boost.org/) Iterator is used Tag filters and for the Object Pointer Collection.
-
-* Debian/Ubuntu: `libboost-dev`
-* openSUSE: `boost-devel`
-* Homebrew: `boost`
 
 ### Boost Program Options
 
