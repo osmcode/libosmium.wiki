@@ -71,9 +71,9 @@ Google Sparsehash (http://code.google.com/p/google-sparsehash/) is needed for th
 * openSUSE: `sparsehash`
 * Homebrew: `google-sparsehash`
 
-### Boost Iterator and Boost Regex
+### Boost Iterator
 
-[Boost](http://www.boost.org/) Iterator is used Tag filters and for the Object Pointer Collection. Boost Regex is used for OPL output. If your Boost version is older than 1.48, Libosmium will use its own copy of the parts of the Regex library it needs.
+[Boost](http://www.boost.org/) Iterator is used Tag filters and for the Object Pointer Collection.
 
 * Debian/Ubuntu: `libboost-dev`
 * openSUSE: `boost-devel`
