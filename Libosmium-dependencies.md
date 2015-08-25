@@ -62,7 +62,7 @@ The [OSMPBF library](https://github.com/scrosby/OSM-binary) is needed for readin
 
 ### Boost Iterator
 
-[Boost](http://www.boost.org/) Iterator is used Tag filters and for the Object Pointer Collection.
+[Boost](http://www.boost.org/) Iterator is used for PBF output, Tag filters, and for the Object Pointer Collection. You need at least version 1.55.
 
 * Debian/Ubuntu: `libboost-dev`
 * openSUSE: `boost-devel`
