@@ -3,8 +3,6 @@
 
 Different parts of Libosmium have different dependencies. You do not need to install all of them, just those that you need for whatever you are doing with Libosmium. But for a beginner it is not always easy to see which dependencies are needed and which aren't. This documentation differentiates between _important_ dependencies and _extra_ dependencies to help you out. You should at least install the important dependencies when starting to experiment with Libosmium, but feel free to install all dependencies. Whatever is not needed will not be used anway, it will not slow down your program or make the binaries bigger.
 
-Two external header-only libraries have been included in the libosmium repository, so you do not need to install them: [protozero](https://github.com/mapbox/protozero) and [utf8-cpp](http://utfcpp.sourceforge.net/).
-
 In addition to the programs listed here, you'll need a C++ compiler which supports C++11. Clang 3.4 or later and GCC 4.8 or later are known to work. For Windows compiler see the [[building instructions|Building Libosmium]].
 
 
@@ -38,6 +36,18 @@ The [OSMPBF library](https://github.com/scrosby/OSM-binary) is needed for readin
 
 * Debian/Ubuntu: `libosmpbf-dev` (The package in Ubuntu 14.04 and older is too old, install from source instead.)
 * Homebrew: `osm-pbf`
+
+### Protozero (since version 2.3.0)
+
+The [Protozero header only library](https://github.com/mapbox/protozero) is needed for reading and writing OSM PBF files](http://wiki.openstreetmap.org/wiki/PBF_Format). A copy of this library is included in the libosmium repository but not installed by default. Either use the packages of your distribution, install it from Github, or use the `INSTALL_PROTOZERO` option of the libosmium CMake configuration to install the bundled version.
+
+* Debian/Ubuntu: `protozero`
+
+### Utfcpp
+
+The [utf8-cpp](http://utfcpp.sourceforge.net/) library is needed for the OPL output format. A copy of this library is included in the libosmium repository but not installed by default. Either use the packages of your distribution, install it from the source, or use the `INSTALL_UTFCPP` option of the libosmium CMake configuration to install the bundled version.
+
+* Debian/Ubuntu: `libutfcpp-dev`
 
 ### Expat
 
