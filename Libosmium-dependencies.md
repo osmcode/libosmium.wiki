@@ -141,6 +141,17 @@ and all extra dependencies with:
         libgdal-dev libgeos++-dev libproj-dev \
         doxygen graphviz
 
+### Arch Linux
+
+You can install all important dependencies with:
+
+    sudo pacman -Suy protobuf boost-libs zlib \
+                      expat cmake make bzip2
+
+and all extra dependencies with:
+
+    sudo pacman -Suy sparsehash boost gdal geos \
+                      proj doxygen
 
 ## Installing dependencies on Mac OS/X
 
