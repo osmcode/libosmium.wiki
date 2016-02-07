@@ -17,6 +17,7 @@ CMake has an optional curses-based configuration tool called `ccmake`. It is rec
 CMake usually generates a Makefile for Make, which you will also need.
 
 * Debian/Ubuntu: `cmake`, `cmake-curses-gui`, `make`
+* CentOS: `cmake`
 
 ### Google Protocol Buffers (until version 2.2)
 
@@ -56,6 +57,7 @@ The [utf8-cpp](http://utfcpp.sourceforge.net/) library is needed for the OPL out
 * Debian/Ubuntu: `libexpat1-dev`
 * openSUSE: `libexpat-devel`
 * Homebrew: `expat`
+* CentOS: `expat-devel`
 
 ### ZLib
 
@@ -63,12 +65,14 @@ The [utf8-cpp](http://utfcpp.sourceforge.net/) library is needed for the OPL out
 
 * Debian/Ubuntu: `zlib1g-dev`
 * openSUSE: `zlib-devel`
+* CentOS: `zlib-devel`
 
 ### bz2lib
 
 [bz2lib](http://www.bzip.org/) is needed for BZip2 support when reading and writing OSM XML files.
 
 * Debian/Ubuntu: `libbz2-dev`
+* CentOS: `bzip2-devel`
 
 ### Boost Iterator
 
@@ -77,6 +81,7 @@ The [utf8-cpp](http://utfcpp.sourceforge.net/) library is needed for the OPL out
 * Debian/Ubuntu: `libboost-dev`
 * openSUSE: `boost-devel`
 * Homebrew: `boost`
+* CentOS: `boost-devel`
 
 ## _Extra_ dependencies
 
@@ -87,12 +92,14 @@ Google Sparsehash (http://code.google.com/p/google-sparsehash/) is needed for th
 * Debian/Ubuntu: `libsparsehash-dev`
 * openSUSE: `sparsehash`
 * Homebrew: `google-sparsehash`
+* CentOS: `sparsehash-devel`
 
 ### Boost Program Options
 
 [Boost Program Options](http://www.boost.org/doc/libs/1_54_0/doc/html/program_options.html) is needed for parsing command line options in some examples.
 
 * Debian/Ubuntu: `libboost-program-options-dev`
+* CentOS: `boost-program-options`
 
 ### GDAL
 
@@ -101,6 +108,7 @@ Google Sparsehash (http://code.google.com/p/google-sparsehash/) is needed for th
 * Debian/Ubuntu: `libgdal-dev`
 * openSUSE: `libgdal-devel`
 * Homebrew: `gdal`
+* CentOS: `gdal-devel`
 
 ### GEOS
 
@@ -109,18 +117,21 @@ Google Sparsehash (http://code.google.com/p/google-sparsehash/) is needed for th
 * Debian/Ubuntu: `libgeos++-dev`
 * openSUSE: `libgeos-devel`
 * Homebrew: `geos`
+* CentOS: `geos-devel`
 
 ### Proj.4
 
 The [Proj.4](http://trac.osgeo.org/proj/) library is needed if you want to project OSM coordinates into spatial reference systems other than Web Mercator (EPSG 3857, often named Google Mercator).
 
 * Debian/Ubuntu: `libproj-dev`
+* CentOS: `proj-devel`, `proj-epsg`
 
 ### Doxygen
 
 The Libosmium API documentation can be built using [Doxygen](http://www.stack.nl/~dimitri/doxygen/). Usually you do not need to do this, because the API reference is available [online](http://osmcode.org/libosmium/reference). If you want to build it yourself, you need [Graphviz](http://www.graphviz.org/) in addition to Doxygen.
 
 * Debian/Ubuntu: `doxygen`, `graphviz`
+* CentOS: `doxygen`
 
 
 ## Installing dependencies on Linux
