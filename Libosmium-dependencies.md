@@ -48,6 +48,7 @@ CMake has an optional curses-based configuration tool called `ccmake`. It is rec
 CMake usually generates a Makefile for Make, which you will also need.
 
 * Debian/Ubuntu: `cmake`, `cmake-curses-gui`, `make`
+* Fedora: `cmake`
 * CentOS: `cmake`
 
 ### Google Protocol Buffers (until version 2.2)
@@ -71,15 +72,17 @@ The [OSMPBF library](https://github.com/scrosby/OSM-binary) is needed for readin
 
 ### Protozero (since version 2.3.0)
 
-The [Protozero header only library](https://github.com/mapbox/protozero) is needed for reading and writing OSM PBF files](http://wiki.openstreetmap.org/wiki/PBF_Format). A copy of this library is included in the libosmium repository but not installed by default. Either use the packages of your distribution, install it from Github, or use the `INSTALL_PROTOZERO` option of the libosmium CMake configuration to install the bundled version.
+The [Protozero header only library](https://github.com/mapbox/protozero) is needed for reading and writing [OSM PBF files](http://wiki.openstreetmap.org/wiki/PBF_Format). A copy of this library is included in the libosmium repository but not installed by default. Either use the packages of your distribution, install it from Github, or use the `INSTALL_PROTOZERO` option of the libosmium CMake configuration to install the bundled version.
 
 * Debian/Ubuntu: `protozero`
+* Fedora: `protozero-devel`
 
 ### Utfcpp
 
 The [utf8-cpp](http://utfcpp.sourceforge.net/) library is needed for the OPL output format. A copy of this library is included in the libosmium repository but not installed by default. Either use the packages of your distribution, install it from the source, or use the `INSTALL_UTFCPP` option of the libosmium CMake configuration to install the bundled version.
 
 * Debian/Ubuntu: `libutfcpp-dev`
+* Fedora: `utf8cpp-devel`
 
 ### Expat
 
@@ -88,6 +91,7 @@ The [utf8-cpp](http://utfcpp.sourceforge.net/) library is needed for the OPL out
 * Debian/Ubuntu: `libexpat1-dev`
 * openSUSE: `libexpat-devel`
 * Homebrew: `expat`
+* Fedora: `expat-devel`
 * CentOS: `expat-devel`
 
 ### ZLib
@@ -96,6 +100,7 @@ The [utf8-cpp](http://utfcpp.sourceforge.net/) library is needed for the OPL out
 
 * Debian/Ubuntu: `zlib1g-dev`
 * openSUSE: `zlib-devel`
+* Fedora: `zlib-devel`
 * CentOS: `zlib-devel`
 
 ### bz2lib
@@ -103,6 +108,7 @@ The [utf8-cpp](http://utfcpp.sourceforge.net/) library is needed for the OPL out
 [bz2lib](http://www.bzip.org/) is needed for BZip2 support when reading and writing OSM XML files.
 
 * Debian/Ubuntu: `libbz2-dev`
+* Fedora: `bzip2-devel`
 * CentOS: `bzip2-devel`
 
 ### Boost Iterator
@@ -112,6 +118,7 @@ The [utf8-cpp](http://utfcpp.sourceforge.net/) library is needed for the OPL out
 * Debian/Ubuntu: `libboost-dev`
 * openSUSE: `boost-devel`
 * Homebrew: `boost`
+* Fedora: `boost-devel`
 * CentOS: `boost-devel`
 
 ## _Extra_ dependencies
@@ -123,6 +130,7 @@ Google Sparsehash (http://code.google.com/p/google-sparsehash/) is needed for th
 * Debian/Ubuntu: `libsparsehash-dev`
 * openSUSE: `sparsehash`
 * Homebrew: `google-sparsehash`
+* Fedora: `sparsehash-devel`
 * CentOS: `sparsehash-devel`
 
 ### Boost Program Options
@@ -139,6 +147,7 @@ Google Sparsehash (http://code.google.com/p/google-sparsehash/) is needed for th
 * Debian/Ubuntu: `libgdal-dev`
 * openSUSE: `libgdal-devel`
 * Homebrew: `gdal`
+* Fedora: `gdal-devel`
 * CentOS: `gdal-devel`
 
 ### GEOS
@@ -148,6 +157,7 @@ Google Sparsehash (http://code.google.com/p/google-sparsehash/) is needed for th
 * Debian/Ubuntu: `libgeos++-dev`
 * openSUSE: `libgeos-devel`
 * Homebrew: `geos`
+* Fedora: `geos-devel`
 * CentOS: `geos-devel`
 
 ### Proj.4
@@ -155,6 +165,7 @@ Google Sparsehash (http://code.google.com/p/google-sparsehash/) is needed for th
 The [Proj.4](http://trac.osgeo.org/proj/) library is needed if you want to project OSM coordinates into spatial reference systems other than Web Mercator (EPSG 3857, often named Google Mercator).
 
 * Debian/Ubuntu: `libproj-dev`
+* Fedora: `proj-devel`, `proj-epsg`
 * CentOS: `proj-devel`, `proj-epsg`
 
 ### Doxygen
@@ -162,5 +173,6 @@ The [Proj.4](http://trac.osgeo.org/proj/) library is needed if you want to proje
 The Libosmium API documentation can be built using [Doxygen](http://www.stack.nl/~dimitri/doxygen/). Usually you do not need to do this, because the API reference is available [online](http://osmcode.org/libosmium/reference). If you want to build it yourself, you need [Graphviz](http://www.graphviz.org/) in addition to Doxygen.
 
 * Debian/Ubuntu: `doxygen`, `graphviz`
+* Fedora: `doxygen`, `graphviz`, `xmlstarlet`
 * CentOS: `doxygen`
 
