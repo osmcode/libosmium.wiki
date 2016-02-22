@@ -6,6 +6,37 @@ Different parts of Libosmium have different dependencies. You do not need to ins
 In addition to the programs listed here, you'll need a C++ compiler which supports C++11. Clang 3.4 or later and GCC 4.8 or later are known to work. For Windows compiler see the [[building instructions|Building Libosmium]].
 
 
+## Installing dependencies on Linux
+
+### Debian/Ubuntu
+
+You can install all important dependencies with:
+
+    sudo apt-get install \
+        cmake cmake-curses-gui make \
+        libexpat1-dev \
+        zlib1g-dev libbz2-dev
+
+and all extra dependencies with:
+
+    sudo apt-get install libsparsehash-dev \
+        libboost-dev libboost-program-options-dev \
+        libgdal-dev libgeos++-dev libproj-dev \
+        doxygen graphviz
+
+### Arch Linux
+
+You can install all important dependencies with:
+
+    sudo pacman -Suy protobuf boost-libs zlib \
+                      expat cmake make bzip2
+
+and all extra dependencies with:
+
+    sudo pacman -Suy sparsehash boost gdal geos \
+                      proj doxygen
+
+
 ## _Important_ dependencies
 
 ### CMake and Make
@@ -132,43 +163,4 @@ The Libosmium API documentation can be built using [Doxygen](http://www.stack.nl
 
 * Debian/Ubuntu: `doxygen`, `graphviz`
 * CentOS: `doxygen`
-
-
-## Installing dependencies on Linux
-
-### Debian/Ubuntu
-
-You can install all important dependencies with:
-
-    sudo apt-get install \
-        cmake cmake-curses-gui make \
-        libexpat1-dev \
-        zlib1g-dev libbz2-dev
-
-and all extra dependencies with:
-
-    sudo apt-get install libsparsehash-dev \
-        libboost-dev libboost-program-options-dev \
-        libgdal-dev libgeos++-dev libproj-dev \
-        doxygen graphviz
-
-### Arch Linux
-
-You can install all important dependencies with:
-
-    sudo pacman -Suy protobuf boost-libs zlib \
-                      expat cmake make bzip2
-
-and all extra dependencies with:
-
-    sudo pacman -Suy sparsehash boost gdal geos \
-                      proj doxygen
-
-## Installing dependencies on Mac OS/X
-
-(...)
-
-## Installing dependencies on Windows
-
-(...)
 
