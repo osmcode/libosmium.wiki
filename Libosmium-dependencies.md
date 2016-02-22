@@ -76,7 +76,7 @@ The [utf8-cpp](http://utfcpp.sourceforge.net/) library is needed for the OPL out
 
 ### Boost Iterator
 
-[Boost](http://www.boost.org/) Iterator is used for PBF output, Tag filters, and for the Object Pointer Collection. You need at least version 1.55.
+[Boost](http://www.boost.org/) Iterator is used for Tag filters, and for the Object Pointer Collection. You need at least version 1.55. Libosmium versions before 2.6.1 also needed it for writing PBF files.
 
 * Debian/Ubuntu: `libboost-dev`
 * openSUSE: `boost-devel`
