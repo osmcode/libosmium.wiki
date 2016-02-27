@@ -6,7 +6,7 @@ Libosmium is generally quite easy to use in your own projects. Just include the 
 
 ## Read the manual
 
-Before you do anything else we recommend you at least skim the [Libosmium concepts manual](http://docs.osmcode.org/osmium-concepts-manual/). This will give you an overview of what and how Libosmium works.
+Before you do anything else we recommend you at least skim the [Libosmium concepts manual](http://docs.osmcode.org/osmium-concepts-manual/) and the [Osmium C++ Library Manual and Reference](http://docs.osmcode.org/libosmium-manual/). This will give you an overview of what and how Libosmium works.
 
 
 ## Read the API reference
