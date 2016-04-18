@@ -111,9 +111,11 @@ The [utf8-cpp](http://utfcpp.sourceforge.net/) library is needed for the OPL out
 * Fedora: `bzip2-devel`
 * CentOS: `bzip2-devel`
 
-### Boost Iterator
+### Boost
 
-[Boost](http://www.boost.org/) Iterator is used for Tag filters, and for the Object Pointer Collection. You need at least version 1.55. Libosmium versions before 2.6.1 also needed it for writing PBF files.
+[Boost](http://www.boost.org/) Iterator is used for Tag filters, and for the Object Pointer Collection. The CRC32 checksum implementatation from boost is needed for caclcuation checksums over OSM objects. Libosmium versions before 2.6.1 also needed Boost for writing PBF files.
+
+You need at least Boost version 1.55.
 
 * Debian/Ubuntu: `libboost-dev`
 * openSUSE: `boost-devel`
