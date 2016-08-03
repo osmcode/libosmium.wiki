@@ -135,7 +135,7 @@ Google Sparsehash (http://code.google.com/p/google-sparsehash/) is needed for th
 * Fedora: `sparsehash-devel`
 * CentOS: `sparsehash-devel`
 
-### Boost Program Options
+### Boost Program Options (until version 2.7.2)
 
 [Boost Program Options](http://www.boost.org/doc/libs/1_54_0/doc/html/program_options.html) is needed for parsing command line options in some examples.
 
